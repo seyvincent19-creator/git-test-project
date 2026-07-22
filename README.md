@@ -1,0 +1,1 @@
+This is my frist project. It is a simple web application that allows users to create and manage their tasks. The application is built using HTML, CSS, and JavaScript, and it uses local storage to save the tasks.
